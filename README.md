@@ -18,7 +18,8 @@ ReShade가 포함된 무설치 통합 패키지라 압축을 풀고 런처를 �
 - **라이트맵 · SSAO** — 장면의 빛을 읽어 그늘과 빛 받는 면의 입체감을 살림
 - **SSGI 반사광 / Bounce light** — 주변 면에서 튕긴 빛의 색을 그늘에
 - **공기 빛 / Air light** — 광원 둘레의 산란과 빛줄기
-- **실측 28mm 렌즈 · 필름 입자 / Measured 28 mm lens, film grain**
+- **HDR 톤 매핑 (2D) / HDR tone mapping (2D)**
+- **실측 렌즈 · 필름 입자 / Measured lens, film grain**
 
 몬드(Mondstadt), 리월(Liyue), 이나즈마(Inazuma), 수메르(Sumeru), 폰타인(Fontaine), 나타(Natlan), 노드크라이(Nod-Krai), 스네즈나야(Snezhnaya)까지, 티바트(Teyvat) 어느 지역에서든 그 장면의 빛을 읽어 적용됩니다.
 
